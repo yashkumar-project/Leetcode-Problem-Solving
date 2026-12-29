@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
 |  |
@@ -29,4 +30,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0112-path-sum) |
+## Array
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+## Hash Table
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->

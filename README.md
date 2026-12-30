@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -18,11 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
@@ -32,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0112-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Array

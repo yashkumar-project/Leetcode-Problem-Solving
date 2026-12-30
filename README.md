@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |

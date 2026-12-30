@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+| [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
 |  |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0124-binary-tree-maximum-path-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->

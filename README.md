@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0011-container-with-most-water) |
 | [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
 ## Hash Table
 |  |
@@ -70,5 +71,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->

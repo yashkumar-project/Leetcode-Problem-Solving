@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0344-reverse-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1796-second-largest-digit-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/0139-word-break) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashkumar-project/Leetcode-Problem-Solving/tree/master/1796-second-largest-digit-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
